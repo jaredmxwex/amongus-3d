@@ -1,0 +1,66 @@
+newmtl Barras
+Kd 0.8 0.8 0.8
+
+newmtl Cadeiras
+Kd 0.8 0.8 0.8
+
+newmtl Caixas
+Kd 0.8 0.8 0.8
+
+newmtl Chao
+Kd 0.8 0.8 0.8
+
+newmtl Cintos
+Kd 0.8 0.8 0.8
+
+newmtl Corpo_turbina
+Kd 0.8 0.8 0.8
+
+newmtl FOGO
+Kd 0.8 0.8 0.8
+
+newmtl Parede
+Kd 0.8 0.8 0.8
+
+newmtl Portao
+Kd 0.8 0.8 0.8
+
+newmtl Portao_Detalhes
+Kd 0.8 0.8 0.8
+
+newmtl Suporte_cadeiras
+Kd 0.8 0.8 0.8
+
+newmtl Turbinas_cano
+Kd 0.8 0.8 0.8
+
+newmtl asa_nave
+Kd 0.8 0.8 0.8
+
+newmtl corpo_nave
+Kd 0.8 0.8 0.8
+
+newmtl lampada
+Kd 0.8 0.8 0.8
+
+newmtl navetras
+Kd 0.8 0.8 0.8
+
+newmtl note_corpo
+Kd 0.8 0.8 0.8
+
+newmtl note_teclas
+Kd 0.8 0.8 0.8
+
+newmtl note_tela
+Kd 0.8 0.8 0.8
+
+newmtl partes_turbina
+Kd 0.8 0.8 0.8
+
+newmtl surport_turbina
+Kd 0.8 0.8 0.8
+
+newmtl vidro_nave
+Kd 0.8 0.8 0.8
+
